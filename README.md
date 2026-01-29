@@ -97,6 +97,9 @@ LLM Response (Ollama - phi3)
 ##  Prompt Engineering (Hallucination Control)
 
 The model is explicitly instructed:
+screenshots/
+<img width="1918" height="1138" alt="image" src="https://github.com/user-attachments/assets/31b59579-a20f-4074-8bff-16cd0e0f4590" />
+
 
 
 
